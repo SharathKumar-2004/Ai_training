@@ -1,0 +1,9 @@
+pandas
+numpy
+sentence-transformers
+scikit-learn
+chromadb
+google-genai
+python-dotenv
+ipykernel
+

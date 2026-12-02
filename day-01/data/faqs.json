@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "category": "Orders",
+        "question": "How can I place an order?",
+        "answer": "Customers can place an order by selecting a product, adding it to the cart, entering the delivery address, and completing the checkout process."
+    },
+    {
+        "id": 2,
+        "category": "Orders",
+        "question": "How can I check my order status?",
+        "answer": "Customers can check their order status by logging into their account and visiting the My Orders section."
+    },
+    {
+        "id": 3,
+        "category": "Orders",
+        "question": "Can I modify my order after placing it?",
+        "answer": "Order modifications are allowed only before the order enters the processing or shipping stage. Customers should contact support for assistance."
+    },
+    {
+        "id": 4,
+        "category": "Orders",
+        "question": "Where can I find my order ID?",
+        "answer": "The order ID is available in the order confirmation email and in the My Orders section of the customer account."
+    },
+    {
+        "id": 5,
+        "category": "Orders",
+        "question": "Can I place multiple orders at once?",
+        "answer": "Yes, customers can place multiple orders by completing separate checkout transactions."
+    },
+    {
+        "id": 6,
+        "category": "Delivery",
+        "question": "How long does standard delivery take?",
+        "answer": "Standard delivery generally takes 3 to 5 business days."
+    },
+    {
+        "id": 7,
+        "category": "Delivery",
+        "question": "Is express delivery available?",
+        "answer": "Express delivery is available in selected locations and generally takes 1 to 2 business days."
+    },
+    {
+        "id": 8,
+        "category": "Delivery",
+        "question": "How can I track my package?",
+        "answer": "Customers can track their packages using the tracking link provided in the order confirmation or shipping email."
+    },
+    {
+        "id": 9,
+        "category": "Delivery",
+        "question": "What happens if my delivery is delayed?",
+        "answer": "Customers should check the tracking information first. If the package is delayed beyond the estimated delivery date, they can contact customer support."
+    },
+    {
+        "id": 10,
+        "category": "Delivery",
+        "question": "Can I change my delivery address?",
+        "answer": "Customers can request an address change before the order is shipped by contacting customer support."
+    },
+    {
+        "id": 11,
+        "category": "Delivery",
+        "question": "Is free delivery available?",
+        "answer": "Free standard delivery is available on orders above 999 rupees."
+    },
+    {
+        "id": 12,
+        "category": "Returns",
+        "question": "What is the return policy?",
+        "answer": "Eligible products can be returned within 7 days of delivery, provided they meet the return conditions."
+    },
+    {
+        "id": 13,
+        "category": "Returns",
+        "question": "How can I return a product?",
+        "answer": "Customers can initiate a return by visiting My Orders, selecting the product, and choosing the Return option."
+    },
+    {
+        "id": 14,
+        "category": "Returns",
+        "question": "Can I return a product without its original packaging?",
+        "answer": "Products should generally be returned with their original packaging, accessories, and tags. Returns are subject to eligibility checks."
+    },
+    {
+        "id": 15,
+        "category": "Returns",
+        "question": "Can I exchange a purchased product?",
+        "answer": "Eligible products can be exchanged within 7 days of delivery through the My Orders section."
+    },
+    {
+        "id": 16,
+        "category": "Returns",
+        "question": "What happens if I receive a damaged product?",
+        "answer": "Customers should report damaged products within 48 hours of delivery and provide supporting photographs."
+    },
+    {
+        "id": 17,
+        "category": "Refunds",
+        "question": "How long does a refund take?",
+        "answer": "Refunds are generally processed within 5 to 7 business days after the returned product is approved."
+    },
+    {
+        "id": 18,
+        "category": "Refunds",
+        "question": "Where will I receive my refund?",
+        "answer": "Refunds are generally credited to the original payment method used during checkout."
+    },
+    {
+        "id": 19,
+        "category": "Refunds",
+        "question": "Can I get a refund for a cancelled order?",
+        "answer": "If payment has already been collected, the refund is initiated after cancellation confirmation."
+    },
+    {
+        "id": 20,
+        "category": "Refunds",
+        "question": "What should I do if my refund is delayed?",
+        "answer": "Customers should check their refund status in My Orders. If the expected processing period has passed, they should contact customer support."
+    },
+    {
+        "id": 21,
+        "category": "Payments",
+        "question": "What payment methods are accepted?",
+        "answer": "The platform accepts credit cards, debit cards, UPI, net banking, and cash on delivery."
+    },
+    {
+        "id": 22,
+        "category": "Payments",
+        "question": "Is cash on delivery available?",
+        "answer": "Cash on delivery is available for eligible products and delivery locations."
+    },
+    {
+        "id": 23,
+        "category": "Payments",
+        "question": "What should I do if my payment fails?",
+        "answer": "Customers should verify their bank or payment application status. If money was deducted but the order was not confirmed, they should contact customer support."
+    },
+    {
+        "id": 24,
+        "category": "Payments",
+        "question": "Can I use multiple payment methods for one order?",
+        "answer": "Currently, customers can use only one payment method per order."
+    },
+    {
+        "id": 25,
+        "category": "Payments",
+        "question": "Are online payments secure?",
+        "answer": "Online payments are processed through secure payment gateways. Customers should never share their passwords, PINs, or OTPs."
+    },
+    {
+        "id": 26,
+        "category": "Cancellations",
+        "question": "Can I cancel my order?",
+        "answer": "Orders can be cancelled before they are shipped through the My Orders section."
+    },
+    {
+        "id": 27,
+        "category": "Cancellations",
+        "question": "Can I cancel an order after shipping?",
+        "answer": "Orders cannot normally be cancelled after shipping. Customers can check the return policy after receiving the product."
+    },
+    {
+        "id": 28,
+        "category": "Cancellations",
+        "question": "Will I receive a refund after cancelling my order?",
+        "answer": "If the order was prepaid, the refund is initiated after successful cancellation confirmation."
+    },
+    {
+        "id": 29,
+        "category": "Account",
+        "question": "How can I create an account?",
+        "answer": "Customers can create an account by selecting Sign Up and providing their name, email address, mobile number, and required registration details."
+    },
+    {
+        "id": 30,
+        "category": "Account",
+        "question": "How can I reset my password?",
+        "answer": "Customers can reset their password by selecting Forgot Password on the login page and following the verification instructions."
+    },
+    {
+        "id": 31,
+        "category": "Account",
+        "question": "Can I change my registered email address?",
+        "answer": "Customers can request an email address change through the account settings or by contacting customer support."
+    },
+    {
+        "id": 32,
+        "category": "Products",
+        "question": "How can I check product availability?",
+        "answer": "Product availability can be checked on the product details page by selecting the required size, color, or other available options."
+    },
+    {
+        "id": 33,
+        "category": "Products",
+        "question": "Do products come with a warranty?",
+        "answer": "Warranty coverage depends on the product. Customers should check the warranty information on the individual product details page."
+    },
+    {
+        "id": 34,
+        "category": "Support",
+        "question": "How can I contact customer support?",
+        "answer": "Customers can contact customer support through the Help section available on the shopping platform."
+    },
+    {
+        "id": 35,
+        "category": "Support",
+        "question": "What should I do if I receive the wrong product?",
+        "answer": "Customers should report incorrect product deliveries through My Orders and initiate a return or replacement request, subject to eligibility."
+    }
+]
